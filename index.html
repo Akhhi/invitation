@@ -27,7 +27,9 @@
       --shadow-soft: 0 14px 36px rgba(59, 45, 35, 0.08);
     }
 
-    * {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -109,7 +111,7 @@
       position: relative;
       z-index: 2;
       text-align: center;
-      margin-top: 12px;
+      margin-top: 2rem;
     }
 
     .cover-subtitle {
@@ -118,7 +120,7 @@
       letter-spacing: 0.28em;
       text-transform: uppercase;
       color: var(--gold-dark);
-      margin-bottom: 10px;
+      margin-bottom: 2rem;
     }
 
     .cover-names {
@@ -137,26 +139,19 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 18px;
-      margin: auto 0;
+      margin-top: 1.5rem;
+      margin-bottom: 8rem;
     }
 
     .wax-seal {
-      width: 124px;
-      height: 124px;
+      width: 200px;
+      height: 200px;
       object-fit: contain;
       display: block;
       position: relative;
       transition: transform 0.35s ease, filter 0.35s ease;
       animation: sealPulse 2.8s ease-in-out infinite;
       cursor: pointer;
-    }
-
-    .wax-seal::before {
-      content: '';
-      position: absolute;
-      border: 1.5px solid rgba(255, 236, 189, 0.6);
-      box-shadow: inset 0 0 8px rgba(58, 38, 9, 0.4);
     }
 
     .wax-seal:hover {
@@ -210,6 +205,7 @@
       font-size: 12px;
       letter-spacing: 0.32em;
       color: var(--gold-dark);
+      margin-bottom: 2.5rem;
     }
 
     /* ================= AUDIO TOGGLE ================= */
@@ -251,7 +247,10 @@
     /* ================= FLOATING PETALS & CONFETTI ================= */
     #fx-layer {
       position: fixed;
-      inset: 0;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
       margin: 0 auto;
       width: 100%;
       max-width: 460px;
@@ -327,6 +326,14 @@
       box-shadow: var(--shadow-soft);
       overflow: hidden;
       margin-bottom: 24px;
+      height: auto;
+      align-content: space-around;
+    }
+
+    @media (max-width: 767px) {
+      .hero-card {
+        height: 95dvh;
+      }
     }
 
     .hero-card::before {
