@@ -4,6 +4,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://Akhhi.github.io/invitation/" />
+  <meta property="og:title" content="The Nikah of Sideeq & Fathima Parvin" />
+  <meta property="og:description"
+    content="Monday, January 04, 2027 · Masjidul Ansaar, Karumbukkadai & Fathima Gani, Podanur, Coimbatore." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/Akhhi/invitation/main/og-image.jpg" />
+
+
   <title>The Nikah of Sideeq &amp; Fathima Parvin — 04 · 01 · 2027</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -71,7 +80,7 @@
 
     /* ================= ENVELOPE COVER OVERLAY ================= */
     #envelope-screen {
-      background-image: url(https://img.magnific.com/premium-vector/elegant-blank-invitation-card-with-gold-floral-border-green-velvet-background_1110150-697.jpg);
+      background-image: url(bg.jpg);
       background-repeat: no-repeat;
       background-size: cover;
       background-position: center;
@@ -97,37 +106,27 @@
       pointer-events: none;
     }
 
-    /* Subtle folded envelope lines */
-    .envelope-crease {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background:
-        linear-gradient(28deg, transparent 49.6%, rgba(169, 129, 60, 0.16) 49.9%, rgba(169, 129, 60, 0.16) 50.1%, transparent 50.4%) left bottom / 50% 55% no-repeat,
-        linear-gradient(-28deg, transparent 49.6%, rgba(169, 129, 60, 0.16) 49.9%, rgba(169, 129, 60, 0.16) 50.1%, transparent 50.4%) right bottom / 50% 55% no-repeat;
-    }
-
     .cover-header {
       position: relative;
       z-index: 2;
       text-align: center;
-      margin-top: 2rem;
+      margin-top: 6.5rem;
     }
 
     .cover-subtitle {
       font-family: 'Montserrat', sans-serif;
-      font-size: 11px;
+      font-size: 0.8rem;
       letter-spacing: 0.28em;
       text-transform: uppercase;
-      color: var(--gold-dark);
+      color: var(--gold);
       margin-bottom: 2rem;
     }
 
     .cover-names {
       font-family: 'Great Vibes', cursive;
-      font-size: 46px;
+      font-size: 3.5rem;
       line-height: 1.15;
-      color: var(--gold);
+      color:#bd2727;
       font-weight: 400;
       text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
     }
@@ -139,8 +138,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      margin-top: 1.5rem;
-      margin-bottom: 8rem;
+      margin-bottom: 3.5rem;
     }
 
     .wax-seal {
@@ -202,10 +200,10 @@
       position: relative;
       z-index: 2;
       font-family: 'Montserrat', sans-serif;
-      font-size: 12px;
+      font-size: 1.1rem;
       letter-spacing: 0.32em;
-      color: var(--gold-dark);
-      margin-bottom: 2.5rem;
+      color: var(--burgundy);
+      margin-bottom: 5.2rem;
     }
 
     /* ================= AUDIO TOGGLE ================= */
@@ -381,7 +379,7 @@
     .groom-name,
     .bride-name {
       font-family: 'Great Vibes', cursive;
-      font-size: 3.9rem;
+      font-size: 4rem;
       line-height: 1.12;
       color: var(--sage);
       font-weight: 400;
@@ -871,8 +869,6 @@
 
     <!-- Envelope Cover Screen -->
     <section id="envelope-screen" class="damask-bg" role="button" tabindex="0" aria-label="Tap to open invitation">
-      <div class="envelope-crease"></div>
-
       <div class="cover-header">
         <div class="cover-subtitle">The Nikah Of</div>
         <h1 class="cover-names">Sideeq &amp; <br /> Fathima Parvin</h1>
